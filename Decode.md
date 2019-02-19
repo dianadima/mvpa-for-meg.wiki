@@ -14,6 +14,8 @@ The following three functions run on 2D data (`trials x features`) + labels, and
 
 ## Time-resolved decoding
 
+The following functions run on 3D data (`sensors/sources x time x trials`) and perform time-resolved decoding.
+
 `time_resolved_kfold` Time-resolved decoding with k-fold cross-validation. Data is sensors/sources x time x trials. Can do feature selection, trial averaging, whitening. Decoding is done using independent windows of specified length. 
 
 `time_resolved_holdout` As above on separate training and test sets.
@@ -22,6 +24,8 @@ The following three functions run on 2D data (`trials x features`) + labels, and
 
 
 ## Searchlight decoding
+
+The following functions run on 3D data (`sensors/sources x time x trials`) and perform space and time-resolved decoding.
 
 `searchlight_kfold` Searchlight time-resolved decoding with k-fold cross-validation, based on spatial structure obtained from get_source_info/get_sensor_info. Can also do decoding at each sensor/source or using any specified sensor/source clusters as long as these are given in a cell array of the right size. 
 
