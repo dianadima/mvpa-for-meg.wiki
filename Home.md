@@ -10,12 +10,12 @@ Scripts for preprocessing sensor-level MEG data, source-reconstructing MEG data 
 Scripts for decoding MEG data across time (time-resolved and temporal generalization) and space (searchlight, region-of-interest, source/channel selection, whole-brain), with kfold or hold-out cross-validation.
 The main scripts use the LibLinear SVM. Scripts based on LibSVM and Matlab SVM are included in subfolders but have not been updated/tested...
 
-## Plot
+## [Plot](https://github.com/dianadima/mvpa-for-meg/wiki/Plot)
 Scripts for plotting decoding results over time and in space (sensor/source) and as movies (over time/rotating brain).
 
-## Stats
+## [Stats](https://github.com/dianadima/mvpa-for-meg/wiki/Stats)
 Non-parametric significance testing with different methods of correcting for multiple comparisons.
 
-## RSA
+## [RSA](https://github.com/dianadima/mvpa-for-meg/wiki/RSA)
 Representational Similarity Analysis scripts (work in progress): create dissimilarity matrices, correlate them with models, calculate a noise ceiling and randomize the correlations for significance testing. 
 
