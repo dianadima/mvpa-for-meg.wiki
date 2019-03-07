@@ -32,6 +32,6 @@ The `Beamforming` folder has functions for beamforming MEG data using an LCMV be
 
 `get_lcmv_data_commfilt` Gets whole-brain virtual sensor data based on 2 specified triggers using a common filter and a template 10 mm sourcemodel.
 
-'get_lcmv_data_aal` Gets 90 virtual sensor timeseries based on 2 specified triggers using a common filter and a template 10 mm sourcemodel. The 90 virtual sensors correspond to peak sources in the specified frequency range in each of 90 AAL regions.
+`get_lcmv_data_aal` Gets 90 virtual sensor timeseries based on 2 specified triggers using a common filter and a template 10 mm sourcemodel. The 90 virtual sensors correspond to peak sources in the specified frequency range in each of 90 AAL regions.
 
 
