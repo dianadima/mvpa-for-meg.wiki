@@ -22,7 +22,7 @@ load('neighbours.mat')
 
 ## Time-resolved decoding and classifier weights
 
-Next, we run time-resolved decoding on all channels using time windows of 5 samples each, selecting a shorter epoch for decoding (we will start at 100 ms before stimulus onset). We will use 5-fold CV, and we will try this with and without trial averaging and whitening:
+Next, we run time-resolved decoding on all channels using time windows of 5 samples each, selecting a shorter epoch for decoding (we will start at 100 ms before stimulus onset). We will use 5-fold CV, and we will try this with and without trial averaging (100 permutations of 3-trial groups) and multivariate noise normalization (MNN):
 
 ```
 sens_result1 = time_resolved_kfold(data, labels, 'mnn', false, 'kfold', 5, 'weights', true, ....                          
